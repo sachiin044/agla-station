@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Agla Station</title>
+<meta name="claude:search" content="A Delhi NCR guide organised by metro station. Pick a station to see things to do and upcoming events near it, filter by price or type, browse an events calendar, and save places. Navy header, station-sign styling and real photos.">
+<meta name="description" content="Pick your Delhi NCR metro station and see things to do and upcoming events nearby."><meta property="og:title" content="Agla Station: utro, ghoomo"><meta property="og:description" content="Things to do and upcoming events near your Delhi NCR metro station.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1430);--ink:light-dark(#14172b,#eef0fb);--dim:light-dark(#555b78,#aab1d3);--line:light-dark(#d9deef,#2d3563);--card:light-dark(#eef1fb,#1a2149);--nav:#1b2a7a;--link:light-dark(#1b2a7a,#a9b8ff);--hot:#d6006f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 Mukta,"Noto Sans Devanagari",sans-serif;overflow-x:clip;padding-bottom:76px}
+.w{max-width:1180px;margin:auto;padding-inline:18px}header{background:var(--nav);color:#fff;padding:14px 0 24px}
+a{color:var(--link)}button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid #f283b4;outline-offset:2px}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.08;margin:14px 0 14px;text-wrap:balance}h2{font-size:24px;line-height:1.15;margin:30px 0 12px}h3{font-size:19px;line-height:1.2;margin:0}p{margin:0}
+.dim{color:var(--dim);font-size:15.5px}.scroll{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 8px}
+.chip{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--line);background:none;font-weight:600;cursor:pointer;display:flex;align-items:center;gap:8px}.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot{width:14px;height:14px;border-radius:50%;background:var(--c);flex:none;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>.bar{display:flex;justify-content:space-between;align-items:center;min-height:44px}.bar a{color:#fff;text-decoration:none;font-weight:800;font-size:20px}.bar span{opacity:.85}
+#q{width:100%;max-width:620px;height:54px;border:0;border-radius:12px;padding:0 18px;background:#fff;color:#14172b;font-size:18px}
+.sign{background:#fff;color:#14172b;border-radius:12px;padding:14px 20px;margin-top:10px;border-bottom:10px solid var(--c)}.sign h1{margin:0}.sign .dim{color:#555b78}.ln{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px}.ln span{display:flex;align-items:center;gap:7px;color:#333a5c}</style>
+<header><div class="w"><div class="bar"><a href="#home">Agla Station</a><span>Delhi NCR</span></div><div id="head"><h1>Which metro are you near?</h1></div><input id="q" type="search" placeholder="Search station or place" aria-label="Search station or place" autocomplete="off"></div></header>
+<style>.stn{display:block;color:inherit;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--card)}.stn .ph{height:130px}.stn div.t{padding:12px 14px 14px}.ph{background:var(--c,#1b2a7a) center/cover;position:relative}.cnt{font-weight:600;color:var(--link);font-size:16px}
+.pl{border-radius:14px;overflow:hidden;background:var(--card);display:flex;flex-direction:column}.pl .ph{height:165px;display:flex;align-items:end}.pl .ph.no{padding:12px 14px;color:#fff;font-weight:800;font-size:24px;line-height:1.05;height:92px;background:#1b2a7a;border-bottom:8px solid var(--c)}.ex{background:#14172bd9;color:#fff;font-size:13px;padding:2px 9px;border-radius:0 8px 0 0}
+.pl .t{padding:12px 14px;display:grid;gap:3px;flex:1;align-content:start}.pr{font-weight:800;color:var(--link)}.un{color:var(--dim)}.act{display:flex;gap:6px;padding:0 8px 8px;flex-wrap:wrap}.act a,.act button{min-height:44px;display:flex;align-items:center;padding:0 10px;border:0;background:none;color:var(--link);font-weight:600;font-size:16px;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.ev{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--line)}.dt{background:var(--hot);color:#fff;border-radius:12px;text-align:center;font-weight:800;font-size:28px;line-height:1;padding:12px 4px 9px;align-self:start}.dt small{display:block;font-size:14px;font-weight:600;margin-top:4px}.ev .act{padding:0;margin-left:-10px}.ev .img{display:none;border-radius:12px;height:130px}.st{display:inline-flex;align-items:center;gap:8px;font-weight:600;min-height:32px}.warn{display:inline-block;border:1.5px solid var(--hot);border-radius:6px;padding:0 8px;font-weight:600;font-size:15px}
+@media(min-width:760px){.ev{grid-template-columns:86px 1fr 250px}.ev .img{display:block}}.note{margin-top:24px;font-size:15.5px;color:var(--dim);max-width:70ch}.cr{columns:2 300px;padding:0;list-style:none;font-size:15px}.cr li{margin-bottom:10px;break-inside:avoid;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:20px 0;font-size:15.5px;color:var(--dim)}
+nav{position:fixed;bottom:0;left:0;right:0;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;z-index:5}nav a{flex:1;max-width:200px;text-align:center;padding:16px 4px 14px;text-decoration:none;color:var(--dim);font-weight:600;border-top:4px solid transparent}nav a[aria-current]{color:var(--link);border-color:var(--hot);font-weight:800}</style>
+<main class="w" id="main"></main>
+<footer><div class="w">Collected from public posts on 30 December 2026. Prices and timings can change, so check before you go. Not linked to Delhi Metro. <a href="#photos">Photo credits</a></div></footer>
+<nav aria-label="Main"><a href="#home">Near metro</a><a href="#events">Events</a><a href="#saved">Saved</a></nav>
+<script src="data.js"></script>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+const P=PLACES.map(([n,s,c,p,m,d,i,x])=>({n,s,c,p,m,d,i,x,id:'p-'+slug(n)}));
+const pad=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=iso(new Date()),day=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)};
+const E=EVENTS.map(([n,a,b,s,v,t,p,f,ok,d,u,i,x])=>({n,a,b,s,v,t,p,f,ok,d,u,i,x,id:'e-'+slug(n)})).filter(e=>e.b>=today).sort((x,y)=>x.a<y.a?-1:x.a>y.a?1:y.ok-x.ok);
+let saved=[];try{saved=JSON.parse(localStorage.getItem('mkp-saved'))||[]}catch(e){}
+let line='',type='All',ef='All';
+const col=s=>LINES[STATIONS[s][2][0]][1],mon=d=>d.toLocaleString('en',{month:'short'});
+const dots=s=>[...STATIONS[s][2]].map(l=>`<span class="dot" style="--c:${LINES[l][1]}"></span>`).join(' ');
+const pl=(n,w)=>n+' '+w+(n==1?'':'s');
+const maps=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const acts=(o,q,msg)=>`<div class="act"><a href="${esc(maps(q))}">Map</a><a href="https://wa.me/?text=${encodeURIComponent(msg+'\n'+maps(q))}">WhatsApp</a><button data-save="${o.id}" aria-pressed="${saved.includes(o.id)}">${saved.includes(o.id)?'Saved':'Save'}</button></div>`;
+const chips=(a,cur,k)=>`<div class="scroll">${a.map(x=>`<button class="chip" data-${k}="${esc(x)}" aria-pressed="${x==cur}">${esc(x)}</button>`).join('')}</div>`;
+const card=(p,w)=>`<article class="pl" style="--c:${col(p.s)}">${p.i?`<div class="ph" role="img" aria-label="${p.x?'Example photo':esc(p.n)}" style="background-image:url(img/${p.i}.jpg)">${p.x?'<span class="ex">Example photo</span>':''}</div>`:`<div class="ph no" aria-hidden="true">${p.c}</div>`}<div class="t"><h3>${esc(p.n)}</h3><p class="${p.m===null?'un':'pr'}">${esc(p.p)}</p><p class="dim">${esc(p.d)}</p>${w?`<a class="st" href="#${p.s}">${dots(p.s)}${esc(STATIONS[p.s][0])}</a>`:''}</div>${acts(p,p.n+' near '+STATIONS[p.s][0]+' Delhi NCR',`${p.n}\n${p.p}\nMetro: ${STATIONS[p.s][0]}`)}</article>`;
+const span=e=>{const a=day(e.a),b=day(e.b);return e.a==e.b?mon(a):'to '+b.getDate()+' '+mon(b)};
+const wk=e=>{const a=day(e.a),b=day(e.b);const f=d=>d.toLocaleString('en',{weekday:'long'});return e.a==e.b?f(a):f(a)+' to '+f(b)};
+const ev=(e,w=1)=>`<article class="ev"><div class="dt">${day(e.a).getDate()}<small>${span(e)}</small></div><div><h3>${esc(e.n)}</h3>${e.ok?'':'<p style="margin:4px 0"><span class="warn">Date not confirmed</span></p>'}<p>${esc(e.v)}</p><p class="dim">${esc([wk(e),e.t].filter(Boolean).join(', '))}</p>${e.p?`<p class="pr">${esc(e.p)}</p>`:''}<p class="dim">${esc(e.d)}</p>${w?`<a class="st" href="#${e.s}">${dots(e.s)}${esc(STATIONS[e.s][0])} metro</a>`:''}${acts(e,e.v+' Delhi NCR',`${e.n}\n${day(e.a).getDate()} ${span(e)}\n${e.v}\nMetro: ${STATIONS[e.s][0]}${e.ok?'':'\nDate not confirmed'}`).replace('<button',(e.u?`<a href="${esc(e.u)}">Official or ticket page</a>`:'')+'<button')}</div>${e.i?`<div class="ph img" role="img" aria-label="${e.x?'Example photo':esc(e.v)}" style="background-image:url(img/${e.i}.jpg)"></div>`:''}</article>`;
+const stn=s=>{const p=P.filter(x=>x.s==s),e=E.filter(x=>x.s==s),i=(p.find(x=>x.i&&!x.x)||e.find(x=>x.i&&!x.x)||{}).i;return`<a class="stn" href="#${s}"><div class="ph" style="--c:${col(s)};${i?`background-image:url(img/${i}.jpg)`:''}"></div><div class="t"><h3>${esc(STATIONS[s][0])}</h3><p class="dim" lang="hi">${STATIONS[s][1]}</p><p class="cnt">${dots(s)} ${[p.length&&pl(p.length,'place'),e.length&&pl(e.length,'event')].filter(Boolean).join(', ')}</p></div></a>`};
+const live=Object.keys(STATIONS).filter(s=>P.some(p=>p.s==s)||E.some(e=>e.s==s));
+const M=$('main');
+function home(){const q=$('q').value.trim().toLowerCase();
+ if(q){const s=live.filter(k=>(STATIONS[k].slice(0,2).join(' ')+' '+STATIONS[k][3]).toLowerCase().includes(q)),p=P.filter(x=>(x.n+' '+x.d+' '+x.c).toLowerCase().includes(q)),e=E.filter(x=>(x.n+' '+x.v).toLowerCase().includes(q));
+  M.innerHTML=(s.length?`<h2>Stations</h2><div class="grid">${s.map(stn).join('')}</div>`:'')+(p.length?`<h2>Places</h2><div class="grid">${p.map(x=>card(x,1)).join('')}</div>`:'')+(e.length?`<h2>Events</h2>${e.map(x=>ev(x)).join('')}`:'')||`<h2>Nothing found for “${esc(q)}”</h2><p>Try a nearby station, or a word like boating, temple or café.</p>`;return}
+ const s=live.filter(k=>!line||STATIONS[k][2].includes(line));
+ M.innerHTML=`<h2>Metro stations</h2><div class="scroll"><button class="chip" data-line="" aria-pressed="${!line}">All lines</button>${Object.keys(LINES).filter(l=>live.some(k=>STATIONS[k][2].includes(l))).map(l=>`<button class="chip" data-line="${l}" aria-pressed="${line==l}"><span class="dot" style="--c:${LINES[l][1]}"></span>${LINES[l][0]}</button>`).join('')}</div><div class="grid" style="margin-top:8px">${s.map(stn).join('')}</div>${E.length?`<h2>Coming up next</h2>${E.filter(e=>e.ok).slice(0,3).map(x=>ev(x)).join('')}<a class="st" href="#events">See all ${E.length} events</a>`:''}`}
+function station(s){const T=['All','Free','Under ₹500','Culture','Outdoors','Games','Food','Shopping'].filter((t,i)=>i<3||P.some(p=>p.s==s&&p.c==t));if(!T.includes(type))type='All';
+ const p=P.filter(x=>x.s==s&&(type=='All'||(type=='Free'?x.m===0:type=='Under ₹500'?x.m!==null&&x.m<500:x.c==type))),e=E.filter(x=>x.s==s),any=P.some(x=>x.s==s);
+ M.innerHTML=(any?`<h2>Things to do</h2>${chips(T,type,'type')}${p.length?`<div class="grid" style="margin-top:8px">${p.map(x=>card(x)).join('')}</div>`:'<p>Nothing here matches that filter. Try All.</p>'}`:'')+(e.length?`<h2>Coming up near this station</h2>${e.map(x=>ev(x,0)).join('')}`:any?'<p class="note">No upcoming events listed near this station yet.</p>':'')}
+function events(){const n=new Date(),w=iso(new Date(n.getFullYear(),n.getMonth(),n.getDate()+7));const we=e=>{for(let d=day(e.a);d<=day(e.b);d.setDate(d.getDate()+1))if(d.getDay()%6==0)return 1};
+ const l=E.filter(e=>ef=='All'||(ef=='Next 7 days'?e.a<=w:ef=='Weekend'?we(e):e.f));
+ M.innerHTML='<div style="height:18px"></div>'+chips(['All','Next 7 days','Weekend','Free'],ef,'ef')+(l.length?l.map(x=>ev(x)).join(''):`<h2>${E.length?'No events match that filter':'No upcoming events right now'}</h2><p>${E.length?'Try All to see everything coming up.':'New events will appear here.'}</p>`)}
+function savedV(){const p=P.filter(x=>saved.includes(x.id)),e=E.filter(x=>saved.includes(x.id));M.innerHTML=p.length||e.length?(p.length?`<h2>Places</h2><div class="grid">${p.map(x=>card(x,1)).join('')}</div>`:'')+(e.length?`<h2>Events</h2>${e.map(x=>ev(x)).join('')}`:'')+'<p class="note">Saved on this device only.</p>':'<h2>Nothing saved yet</h2><p>Tap Save on a place or event and it will show up here. <a href="#home">Find a station</a></p>'}
+function photos(){M.innerHTML=`<p class="note">Photos come from Wikimedia Commons. They were cropped and resized. Ones marked “Example photo” show the activity, not the actual venue.</p><ul class="cr" style="margin-top:20px">${Object.values(CREDITS).map(([f,l,a])=>`<li><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f)}">${esc(f.replace(/_/g,' ').replace(/\.\w+$/,''))}</a><br>${esc(a)}, ${/^CC/.test(l)?`<a href="https://creativecommons.org/licenses/${l.slice(3).toLowerCase().replace(' ','/')}/">${l}</a>`:l}</li>`).join('')}</ul>`}
+function go(keep){const h=location.hash.slice(1),s=STATIONS[h]&&h,v=s?'st':['events','saved','photos'].includes(h)?h:'home';
+ $('q').hidden=v!='home';
+ $('head').innerHTML=s?`<div class="sign" style="--c:${col(s)}"><span lang="hi">${STATIONS[s][1]}</span><h1>${esc(STATIONS[s][0])}</h1><div class="ln">${[...STATIONS[s][2]].map(l=>`<span><i class="dot" style="--c:${LINES[l][1]}"></i>${LINES[l][0]}</span>`).join('')}</div></div>`:`<h1>${{home:'Which metro are you near?',events:'Upcoming events',saved:'Saved',photos:'Photo credits'}[v]}</h1>`;
+ s?station(s):({home,events,saved:savedV,photos})[v]();
+ document.querySelectorAll('nav a').forEach(a=>a.hash==(v=='st'||v=='home'?'#home':'#'+v)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));if(!keep)scrollTo(0,0)}
+addEventListener('hashchange',()=>{type='All';$('q').value='';go()});$('q').addEventListener('input',home);
+M.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.save){saved=saved.includes(d.save)?saved.filter(x=>x!=d.save):[...saved,d.save];try{localStorage.setItem('mkp-saved',JSON.stringify(saved))}catch(x){}const on=saved.includes(d.save);if(location.hash=='#saved')go(1);else{b.textContent=on?'Saved':'Save';b.setAttribute('aria-pressed',on)}return}
+ const x=M.querySelector('.scroll')?.scrollLeft;if('line'in d)line=d.line;if(d.type)type=d.type;if(d.ef)ef=d.ef;go(1);const c=M.querySelector('.scroll');if(c){c.scrollLeft=x;c.querySelector('[aria-pressed=true]')?.focus()}});
+go()}</script></body></html>
