@@ -295,6 +295,7 @@ const PLACES=[
 // [name, start, end, station, venue, time, price, free?, confirmed?, note, link, photo, photo is only an example]
 const EVENTS=[
 ['India Biennale','2026-12-04','2027-03-21','supreme-court','Purana Qila and other monuments','','About ₹100 for a day pass',0,1,'Art, design and culture shows. Purana Qila is listed as 7 AM to 9 PM. Check the day’s programme and book on the official site.','https://indiabiennale.culture.gov.in/'],
+['Punjab FC vs Inter Kashi','2027-01-07','2027-01-07','jln-stadium','Jawaharlal Nehru Stadium','7:30 PM','From ₹99',0,1,'Indian Super League football. About 500 m from the metro.','https://punjabfc.com/match-center/'],
 ['PALM Expo','2027-01-07','2027-01-09','supreme-court','Bharat Mandapam, Hall 6','','',0,1,'Trade show for sound and lighting professionals. About 500 m from the metro.','https://www.palmexpodelhi.com','mandapam'],
 ['Candlelight: Queen vs ABBA','2027-01-08','2027-01-08','jln-stadium','Sunder Nursery','7 PM and 9 PM','From ₹1,799',0,1,'About 1.5 km from the metro.','https://liveyourcity.com/m/250179','candle',1],
 ['Indusfood','2027-01-08','2027-01-10','knowledge-park-ii','India Expo Centre & Mart','10 AM to 6 PM','',0,1,'Trade visitors only.','https://indusfood.co.in/about-us'],
@@ -303,10 +304,10 @@ const EVENTS=[
 ['Candlelight: A Night of Ghazals','2027-01-16','2027-01-16','jor-bagh','Safdarjung Tomb','6 PM','From ₹1,999',0,1,'About 1.5 km from the metro.','https://liveyourcity.com/m/338405','safdar'],
 ['India Science Festival','2027-01-16','2027-01-17','iit-delhi','IIT Delhi','10 AM to 6 PM','Free, register first',1,1,'Show your QR code at the gate.','https://www.indiasciencefest.org/register','iitd'],
 ['New Delhi World Book Fair','2027-01-16','2027-01-24','supreme-court','Bharat Mandapam, Halls 2 to 6','11 AM to 8 PM','',0,1,'About 500 m from the metro.','https://www.nbtindia.gov.in/bookfairs/','mandapam'],
-['Bismil Ki Mehfil','2027-01-16','2027-01-16','indraprastha','Indira Gandhi Arena, IP Estate','','',0,0,'Sufi music show. About 1 km from the metro.',''],
-['Kumar Sanu live','2027-01-16','2027-01-16','yashobhoomi','Sector 25, Dwarka','','',0,0,'Also listed elsewhere as 7 January at JLN Stadium.','https://allevents.in/performer/kumar-sanu'],
-['Consumer Electronic Imaging Fair','2027-01-16','2027-01-18','supreme-court','Bharat Mandapam, Halls 12 and 12A','','',0,0,'Camera and photography trade fair.',''],
-['Republic Day Parade','2027-01-26','2027-01-26','central-secretariat','Kartavya Path','','',0,1,'Check official ticket and entry rules first.','','indiagate'],
+['Bismil Ki Mehfil','2027-01-16','2027-01-16','indraprastha','Indira Gandhi Arena, IP Estate','8 PM','From ₹999',0,1,'Sufi music show. Tickets on BookMyShow. About 1 km from the metro.',''],
+['Kumar Sanu live','2027-01-16','2027-01-16','yashobhoomi','Sector 25, Dwarka','7:30 PM','From ₹1,999',0,1,'Bollywood concert. Tickets on BookMyShow.','https://allevents.in/performer/kumar-sanu'],
+['Consumer Electronic Imaging Fair','2027-01-16','2027-01-18','supreme-court','Bharat Mandapam, Halls 12 and 12A','10 AM to 6 PM','',0,1,'Camera and photography trade fair. These are the organiser’s dates. The venue’s calendar says 15 to 17 January, so check before you go.','https://www.aiptia.org/'],
+['Republic Day Parade','2027-01-26','2027-01-26','central-secretariat','Kartavya Path','','2027 price not announced',0,1,'Tickets are not on sale yet. They were ₹20 and ₹100 in 2026, and sales opened in early January. Buy only on the official Aamantran site or at government counters.','https://aamantran.mod.gov.in','indiagate'],
 ['Jashn-e-Rekhta','2027-01-29','2027-01-31','sarai-kale-khan','Baansera Park','','Tickets to be announced',0,1,'Three days of Urdu poetry, music and food.','https://jashnerekhta.org'],
 ['Mere Krishn','2027-01-29','2027-01-31','mandi-house','Kamani Auditorium','Multiple shows','',0,1,'Stage play. About 500 m from the metro.','https://www.district.in/events/mere-krishn-a-live-theatrical-experience-of-shree-krishn-life-delhi-02-2027-buy-tickets']];
 // Shop guides. Key is the market's name in PLACES. shops: [what to buy, [shop numbers], extra search words, details, [[shop number or landmark, what it has, price]]]
