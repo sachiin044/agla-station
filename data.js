@@ -86,6 +86,7 @@ const STATIONS={
 "golf-course":["Golf Course", "गोल्फ कोर्स", "B", "noida sector 43 sector 44"],
 "noida-sector-144":["Noida Sector 144", "नोएडा सेक्टर 144", "A", ""],
 "pari-chowk":["Pari Chowk", "परी चौक", "A", "greater noida"],
+"sector-42-43":["Sector 42–43","सेक्टर 42–43","T","gurugram gurgaon golf course road"],
 "sector-53-54":["Sector 53–54", "सेक्टर 53–54", "T", "gurugram gurgaon golf course road horizon"],
 "sector-55-56":["Sector 55–56", "सेक्टर 55–56", "T", "gurugram gurgaon golf course extension road"]};
 // [name, station, type, price text, lowest price (0 = free, null = unknown), detail, photo, photo is only an example]
@@ -129,7 +130,7 @@ const PLACES=[
 ['Code Break 60','lajpat-nagar','Games',NC,null,'Escape rooms against the clock','escape',1],
 ['Waste to Wonder Park','sarai-kale-khan','Outdoors','₹50',50,'World monuments made of scrap. 11 AM to 11 PM, Sunday 10 AM to 10 PM. Closed Monday. Children ₹25','waste'],
 ['Akshardham Temple','akshardham','Culture','Free, water show ₹110',0,'10 AM to 6:30 PM. Closed Monday. Phones and bags not allowed','akshardham'],
-['EOD Adventure Park','mayur-vihar','Outdoors','From ₹300',300,'Sky cycling, ropes and climbing'],
+['EOD Adventure Park','mayur-vihar','Outdoors','About ₹300 to ₹600',300,'Sky cycling, ropes, zipline and climbing. Price depends on the activities you pick'],
 ['Lotus Temple','kalkaji-mandir','Culture','Free',0,'Winter hours 9 AM to 5:30 PM. Closed Monday','lotus'],
 ['Golf at Siri Fort','green-park','Outdoors','₹300 a session',300,'Driving range at the sports complex','golf',1],
 ['Gardin by Diggin','green-park','Food',NC,null,'Garden café in Anand Lok'],
@@ -188,7 +189,7 @@ const PLACES=[
 ['Go-karting, Great India Place','noida-sector-18','Games','₹500 to ₹1,000',500,'Track in Sector 38','kart',1],
 ['Boomland','noida-sector-18','Games',NC,null,'Huge inflatable play park'],
 ['Grid games at Wave One','noida-sector-18','Games',NC,null,'Light-up floor games in Wave One Mall'],
-['District9','noida-sector-18','Games',NC,null,'Pickleball courts'],
+['District9','noida-city-centre','Games','From ₹500 a slot',500,'Glow-in-the-dark pickleball and other sports courts in Sector 33. Take an auto'],
 ['Gardens Galleria','noida-sector-18','Food','Free to enter',0,'Restaurants and nightlife'],
 ['Snow World','noida-city-centre','Games','₹700 to ₹1,000',700,'Indoor snow at Bhutani City Centre 32','snow',1],
 ['Wetland Park','noida-city-centre','Outdoors',NC,null,'Lakeside walkway, best at sunset'],
@@ -211,7 +212,7 @@ const PLACES=[
 ['Climb City','noida-sector-83','Games','₹1,000',1000,'Indoor rock climbing in Sector 132, ages 6 and up. 11 AM to 9 PM. About 2.4 km, take an auto','climbing',1],
 ['Vortex Gaming Sanctuary','noida-sector-83','Games',NC,null,'VR rides and arcade'],
 ['Gulshan One29 Mall','noida-sector-142','Market','Free to enter',0,'Mall and restaurants on the expressway'],
-['Veda Adventures','noida-sector-148','Outdoors',NC,null,'ATV rides on dirt tracks near Sectors 148 and 150. 10 AM to 8 PM. Take an auto'],
+['Veda Adventures','noida-sector-148','Outdoors','Adults ₹1,199, children ₹999',999,'Outdoor adventure park near Sector 150. 8 AM to 8 PM. ATV rides are ₹500 a lap, on a separate ticket. Take an auto'],
 ['Cyber City and Cyber Hub','cyber-city','Food','Free to enter',0,'Restaurants and evening crowd','cyber'],
 ['Ice skating at Ambience Mall','moulsari-avenue','Games','₹700 to ₹1,000',700,'Indoor rink inside the mall','ambience'],
 ['The Pink Falcon','sikanderpur','Games','From ₹499',499,'Indoor glow-in-the-dark karting beside the metro. 12 PM to 10 PM'],
@@ -291,7 +292,12 @@ const PLACES=[
 ["Alienkind, Lodhi Colony", "jor-bagh", "Food", "About ₹400 to ₹1,600", null, "Burgers and juices. 10 AM to 1 AM"],
 ["Alienkind, Sector 54", "sector-53-54", "Food", "About ₹200 to ₹1,400", null, "Burgers and juices. 10 AM to 11 PM"],
 ["Araba Reserve", "noida-sector-81", "Food", "About ₹1,000 for two", null, "Coffee in Sector 104. 11 AM to 11 PM, Saturday and Sunday till 2 AM. About 2 km, take an auto"],
-["Cafe Wink, Sector 144", "noida-sector-144", "Food", "About ₹800 to ₹2,000 for two", null, "12 PM to 11 PM"]];
+["Cafe Wink, Sector 144", "noida-sector-144", "Food", "About ₹800 to ₹2,000 for two", null, "12 PM to 11 PM"],
+["Mini Golf Madness","sector-42-43","Games","₹949 to ₹999",949,"Neon indoor mini golf at Golf Avenue 42. 11 AM to midnight. Ages 8 and up. Grip socks are ₹100 extra","minigolf",1],
+["F9 Go Karting","iffco-chowk","Games","From ₹700",700,"Outdoor track on the Sector 17/18 Link Road, Gurugram. ₹700 for 16 laps on weekdays, from ₹800 on weekends. 1 PM to 10 PM","kart",1],
+["Gurgaon Horse Club","sector-55-56","Outdoors","From ₹500",500,"15-minute joyride for ₹500, longer lessons and trails cost more. In Sector 59. 6 AM to 11 AM and 3 PM to 7 PM. Call ahead and take a cab","horse",1],
+["Elevate Adventure Park","sector-55-56","Outdoors","From ₹999",999,"Zipline, rope courses and obstacle challenges at Balola. Opens 10:30 AM daily. Take a cab"],
+["Worlds of Wonder","noida-sector-18","Games",NC,null,"Water and amusement park in Sector 38A, 10 AM to 6 PM. The dry rides were reported closed for upgrades, so call before you go"]];
 // [name, start, end, station, venue, time, price, free?, confirmed?, note, link, photo, photo is only an example]
 const EVENTS=[
 ['India Biennale','2026-12-04','2027-03-21','supreme-court','Purana Qila and other monuments','','About ₹100 for a day pass',0,1,'Art, design and culture shows. Purana Qila is listed as 7 AM to 9 PM. Check the day’s programme and book on the official site.','https://indiabiennale.culture.gov.in/'],
